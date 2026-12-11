@@ -1,0 +1,12 @@
+{
+  "kattube": {
+    "version": "1.1.0",
+    "url": "https://github.com/kikerayo/KatApps/releases/download/v1.1.0/KatTube.exe",
+    "notes": "QR con codigo fijo, reproductor sin pantalla en negro, biblioteca que no se cuelga, pantalla completa con F11, verificado y 'usar de todas formas'."
+  },
+  "katmusic": {
+    "version": "1.1.0",
+    "url": "https://github.com/kikerayo/KatApps/releases/download/v1.1.0/KatMusic.exe",
+    "notes": "Biblioteca mas rapida y sin colgarse, QR con codigo fijo, pantalla completa con F11 y 'usar de todas formas'."
+  }
+}
