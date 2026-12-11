@@ -1,12 +1,12 @@
 {
   "kattube": {
-    "version": "1.2.0",
-    "url": "https://github.com/kikerayo/KatApps/releases/download/v1.2.0/KatTube.exe",
-    "notes": "Tema Frutiger Aero alternable, verificado azul, y los arreglos (QR fijo, reproductor, biblioteca, F11)."
+    "version": "1.2.1",
+    "url": "https://github.com/kikerayo/KatApps/releases/download/v1.2.1/KatTube.exe",
+    "notes": "Arreglado el reproductor (ya no se detiene al microsegundo), videos largos, shorts verticales, Fullscreen real (boton y F11) e insignia de staff."
   },
   "katmusic": {
-    "version": "1.2.0",
-    "url": "https://github.com/kikerayo/KatApps/releases/download/v1.2.0/KatMusic.exe",
-    "notes": "Tema Frutiger Aero alternable, biblioteca mas rapida, QR fijo, F11."
+    "version": "1.2.1",
+    "url": "https://github.com/kikerayo/KatApps/releases/download/v1.2.1/KatMusic.exe",
+    "notes": "Fullscreen con F11, insignia de staff, y la biblioteca ahora te dice el error si no carga."
   }
 }
